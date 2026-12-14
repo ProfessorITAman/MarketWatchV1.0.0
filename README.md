@@ -81,7 +81,7 @@ MarketWatch/
 ├── :domain/          # UseCase + Models (StockQuote)
 ├── :core/            # Extensions + Utils
 ├── .gitignore
-└── README.md    ← Вы здесь!
+└── README.md    
 
 Аман Тынысов
 https://www.alphavantage.co/
