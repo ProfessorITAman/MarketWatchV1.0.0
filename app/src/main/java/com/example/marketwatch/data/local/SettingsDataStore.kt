@@ -51,7 +51,7 @@ class SettingsDataStore(private val context: Context) {
             initialValue = "ru"
         )
 
-    val isDarkModeStateFlow: StateFlow<Boolean> = isDarkModeFlow  // Уже есть!
+    val isDarkModeStateFlow: StateFlow<Boolean> = isDarkModeFlow 
         .stateIn(
             scope = CoroutineScope(Dispatchers.IO + SupervisorJob()),
             started = SharingStarted.WhileSubscribed(5000),
